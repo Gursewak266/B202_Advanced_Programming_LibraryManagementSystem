@@ -1,0 +1,8 @@
+LIBRARY	1
+ADMIN	1	Library Administrator	admin	s02bKHDF9PX1lGbFxMYq/g==.nzbvaRAt+wOldlxTIsdqzRSzh2Y9DR1k3M+tduglQzg=
+MEMBER	2	Demo Member	member	ZN+X9EoregXg9SKJ21eVjg==.8AyVE9MbMHlyAitGzjcYTzRsusV+acOe597w5VLUzIs=	true
+BOOK	1	The Hobbit	J. R. R. Tolkien	false
+BOOK	2	Pride and Prejudice	Jane Austen	false
+BOOK	3	A Brief History of Time	Stephen Hawking	false
+LOAN	1	2	2	2026-12-11	2026-12-25	2026-12-11
+LOAN	2	2	2	2026-12-11	2026-12-25	
